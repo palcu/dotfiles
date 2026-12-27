@@ -14,10 +14,9 @@ paths, hostnames, tooling, secrets, or aliases here.
 
 ## Conventions
 
+- Keep the package list minimal: only add tools that are actually used.
 - zsh only. Aliases that shadow core utils (`cat`, `ls`, `diff`) must be
   guarded with `(( $+commands[...] ))` so a missing binary can't break the
   command in non-interactive shells.
-- Debian renames `bat`->`batcat` and `fd`->`fdfind`; `install.sh` shims them
-  back to their upstream names in `~/.local/bin`.
 - To apply changes on the server: `git pull` then re-run `./install.sh` if
   files or packages were added.

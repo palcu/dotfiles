@@ -7,14 +7,7 @@ DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 echo "==> Installing packages"
 sudo apt-get update -qq
 sudo apt-get install -y \
-  zsh zsh-autosuggestions zsh-syntax-highlighting \
-  git git-delta gh tmux neovim jq ripgrep bat fd-find eza \
-  curl wget htop nmap
-
-echo "==> Shimming Debian-renamed binaries (batcat->bat, fdfind->fd)"
-mkdir -p "$HOME/.local/bin"
-ln -sfn /usr/bin/batcat "$HOME/.local/bin/bat"
-ln -sfn /usr/bin/fdfind "$HOME/.local/bin/fd"
+  zsh git gh tmux neovim jq ripgrep curl
 
 echo "==> Symlinking dotfiles"
 link() {

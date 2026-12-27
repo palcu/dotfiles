@@ -28,13 +28,10 @@ zstyle ':completion:*:descriptions' format ''
 zstyle ':completion:*:warnings' format 'No matches for: %d'
 zstyle ':completion:*' group-name ''
 
-# --- Modern core-util replacements (only when installed) ---
+# --- Core utils ---
 export TIME_STYLE=long-iso     # YYYY-MM-DD in ls output
 export BLOCK_SIZE="'1"         # 1,000,000 for big sizes
-(( $+commands[eza] ))    && alias ls='eza'
-(( $+commands[bat] ))    && alias cat='bat'
-(( $+commands[delta] ))  && alias diff='delta'
-(( $+commands[nvim] ))   && { alias vim='nvim'; alias vi='nvim'; }
+(( $+commands[nvim] )) && { alias vim='nvim'; alias vi='nvim'; }
 
 # --- Aliases ---
 alias reload='source ~/.zshrc'
@@ -67,13 +64,6 @@ bindkey '^[[1;3C' forward-word    # tmux ubuntu
 
 # --- Prompt: user at host in path ---
 PROMPT=$'\n%F{magenta}%n%f at %F{yellow}%m%f in %F{green}%~%f\n$ '
-
-# --- Plugins (apt: zsh-autosuggestions, zsh-syntax-highlighting) ---
-_p=/usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
-[[ -f $_p ]] && { source $_p; ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=8'; }
-_p=/usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh   # must be last
-[[ -f $_p ]] && source $_p
-unset _p
 
 # --- Machine-local overrides ---
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
