@@ -5,7 +5,7 @@ one install script.
 
 ## Layout
 
-- `home/` — dotfiles symlinked into `$HOME` (`.zshrc`, `.gitconfig`, `.tmux.conf`, `.gitignore`, `.config/nvim/`)
+- `home/` — dotfiles symlinked into `$HOME` (`.zshrc`, `.gitconfig`, `.tmux.conf`, `.gitignore`, `.vimrc`)
 - `install.sh` — installs apt packages, creates the symlinks, sets up tmux plugins
 
 ## Setup

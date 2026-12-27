@@ -7,7 +7,7 @@ DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 echo "==> Installing packages"
 sudo apt-get update -qq
 sudo apt-get install -y \
-  zsh git gh tmux neovim jq ripgrep curl
+  zsh git gh tmux vim jq ripgrep curl
 
 echo "==> Symlinking dotfiles"
 link() {
@@ -24,7 +24,7 @@ link "$DOTFILES/home/.zshrc"      "$HOME/.zshrc"
 link "$DOTFILES/home/.gitconfig"  "$HOME/.gitconfig"
 link "$DOTFILES/home/.gitignore"  "$HOME/.gitignore"
 link "$DOTFILES/home/.tmux.conf"  "$HOME/.tmux.conf"
-link "$DOTFILES/home/.config/nvim" "$HOME/.config/nvim"
+link "$DOTFILES/home/.vimrc"     "$HOME/.vimrc"
 
 echo "==> tmux plugin manager"
 if [[ ! -d "$HOME/.tmux/plugins/tpm" ]]; then

@@ -4,7 +4,7 @@
 	# Signing key is machine-local: set signingKey in ~/.gitconfiglocal,
 	# or rely on the agent-provided key via gpg.ssh.defaultKeyCommand.
 [core]
-	editor = nvim
+	editor = vim
 	excludesfile = ~/.gitignore
 [merge]
 	tool = vimdiff

@@ -1,7 +1,7 @@
 # zsh config for slytherin (personal Ubuntu server).
 
 # --- Environment ---
-export EDITOR="nvim"
+export EDITOR="vim"
 export LC_ALL="en_US.UTF-8"
 export LANG="en_US.UTF-8"
 export PATH="$HOME/.local/bin:$PATH"
@@ -31,7 +31,6 @@ zstyle ':completion:*' group-name ''
 # --- Core utils ---
 export TIME_STYLE=long-iso     # YYYY-MM-DD in ls output
 export BLOCK_SIZE="'1"         # 1,000,000 for big sizes
-(( $+commands[nvim] )) && { alias vim='nvim'; alias vi='nvim'; }
 
 # --- Aliases ---
 alias reload='source ~/.zshrc'
